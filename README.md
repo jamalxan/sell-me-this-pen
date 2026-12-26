@@ -38,11 +38,11 @@ He will not tell you what is really stopping him. You have to ask well enough to
 
 | Buyer | | Level |
 | --- | --- | --- |
-| **Nora Vance** | Managing director who signs every invoice herself | easy |
-| **Tim Okafor** | Head of operations who "will think about it" | medium |
+| **Nigora Karimova** | Managing director who signs every invoice herself | easy |
+| **Temur Aliyev** | Head of operations who "will think about it" | medium |
 | **Rustam aka** | Tashkent shopkeeper who has bargained since he was nine | medium |
-| **Dana Kowalczyk** | Engineering lead already using your competitor | hard |
-| **Greta Brandt** | German accountant, 26 years without a late filing | hard |
+| **Dilnoza Rahimova** | Engineering lead already using your competitor | hard |
+| **Gulnora Yusupova** | Accountant, 26 years without a late filing | hard |
 
 Each has three possible objections, drawn at random, so a rematch is a new game.
 

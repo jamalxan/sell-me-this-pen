@@ -1,6 +1,6 @@
 # Add a buyer
 
-1. Copy `skills/sell-me-this-pen/buyers/nora-vance.md` to `buyers/<your-id>.md` in the same folder.
+1. Copy `skills/sell-me-this-pen/buyers/nigora-karimova.md` to `buyers/<your-id>.md` in the same folder.
 2. Change everything in it.
 3. Run `npm run lint:buyers` and `npm test`.
 4. Play one full game against your buyer, then open a pull request with the result card.
