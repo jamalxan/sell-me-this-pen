@@ -1,0 +1,13 @@
+{
+  "name": "sell-me-this-pen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Your AI agent becomes a stubborn buyer. You have 10 messages to sell it your project.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/game.test.mjs test/exhaustive.test.mjs test/cli.test.mjs",
+    "lint:buyers": "node skills/sell-me-this-pen/scripts/game.mjs lint"
+  }
+}
