@@ -94,7 +94,7 @@ test('the envelope number changes if the secret changes', () => {
   assert.notEqual(envelope(a, 'n'), envelope(b, 'n'));
 });
 test('broken buyer files are explained', () => {
-  const src = readFileSync(new URL('buyers/nigora-karimova.md', ROOT), 'utf8');
+  const src = readFileSync(new URL('buyers/nigora-karimova.md', ROOT), 'utf8').replace(/\r\n/g, '\n'); // git may check out CRLF on Windows
   assert.throws(() => parseBuyer(src.replace('difficulty: easy', 'difficulty: brutal')), /difficulty/);
   assert.throws(() => parseBuyer(src.replace(/- clue 2:.*\n/, '')), /burned-before/);
   assert.doesNotThrow(() => parseBuyer(src.replace(/\n/g, '\r\n')));
